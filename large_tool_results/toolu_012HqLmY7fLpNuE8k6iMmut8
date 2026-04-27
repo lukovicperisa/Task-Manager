@@ -1,0 +1,702 @@
+
+> kanban-board@1.0.0 test
+> npm run test --workspace=server && npm run test --workspace=client
+
+
+> kanban-server@1.0.0 test
+> vitest run
+
+
+ RUN  v1.6.1 /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/server
+
+ ❯ src/test/auth.test.ts  (11 tests | 11 failed) 7ms
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > registers a new user and returns 201 with token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for duplicate email
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for missing username
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for missing email
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for short password
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for invalid email
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 200 with token for valid credentials
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 401 for wrong password
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 401 for unknown email
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 400 for missing email
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 400 for missing password
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+ ❯ src/test/tasks.test.ts  (28 tests | 28 failed) 13ms
+   ❯ src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns empty array initially
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns tasks with creator_username after creation
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns 401 without token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns 401 with invalid token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > POST /api/tasks > creates a task with auto-assigned position
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > POST /api/tasks > assigns incrementing positions
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 400 if title is missing
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 400 if title exceeds max length
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 401 without token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > updates title and description
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 404 for unknown task id
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 400 if title is missing
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 401 without token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > moves a task to another column
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > positions in source column are compacted after move
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > reorders within the same column
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 404 for unknown task id
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 400 for invalid status
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 401 without token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > deletes a task and returns 200
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > reindexes remaining tasks after deletion
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > returns 404 for unknown task id
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > returns 401 without token
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > GET /api/tasks returns 401 without JWT
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > POST /api/tasks returns 401 without JWT
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > PUT /api/tasks/1 returns 401 without JWT
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > PATCH /api/tasks/1/move returns 401 without JWT
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+   ❯ src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > DELETE /api/tasks/1 returns 401 without JWT
+     → Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 39 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > registers a new user and returns 201 with token
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for duplicate email
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for missing username
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for missing email
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for short password
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/register > returns 400 for invalid email
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 200 with token for valid credentials
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 401 for wrong password
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 401 for unknown email
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 400 for missing email
+ FAIL  src/test/auth.test.ts > Auth API > POST /api/auth/login > returns 400 for missing password
+Error: Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+ ❯ bindings ../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ Module.createTestDb src/test/helpers.ts:23:14
+     21| 
+     22| export function createTestDb(): Database.Database {
+     23|   const db = new Database(':memory:');
+       |              ^
+     24|   const schema = loadSchema();
+     25|   db.exec(schema);
+ ❯ src/test/auth.test.ts:9:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { tries: [ '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node' ] }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/39]⎯
+
+ FAIL  src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns empty array initially
+ FAIL  src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns tasks with creator_username after creation
+ FAIL  src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns 401 without token
+ FAIL  src/test/tasks.test.ts > Tasks API > GET /api/tasks > returns 401 with invalid token
+ FAIL  src/test/tasks.test.ts > Tasks API > POST /api/tasks > creates a task with auto-assigned position
+ FAIL  src/test/tasks.test.ts > Tasks API > POST /api/tasks > assigns incrementing positions
+ FAIL  src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 400 if title is missing
+ FAIL  src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 400 if title exceeds max length
+ FAIL  src/test/tasks.test.ts > Tasks API > POST /api/tasks > returns 401 without token
+ FAIL  src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > updates title and description
+ FAIL  src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 404 for unknown task id
+ FAIL  src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 400 if title is missing
+ FAIL  src/test/tasks.test.ts > Tasks API > PUT /api/tasks/:id > returns 401 without token
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > moves a task to another column
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > positions in source column are compacted after move
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > reorders within the same column
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 404 for unknown task id
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 400 for invalid status
+ FAIL  src/test/tasks.test.ts > Tasks API > PATCH /api/tasks/:id/move > returns 401 without token
+ FAIL  src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > deletes a task and returns 200
+ FAIL  src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > reindexes remaining tasks after deletion
+ FAIL  src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > returns 404 for unknown task id
+ FAIL  src/test/tasks.test.ts > Tasks API > DELETE /api/tasks/:id > returns 401 without token
+ FAIL  src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > GET /api/tasks returns 401 without JWT
+ FAIL  src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > POST /api/tasks returns 401 without JWT
+ FAIL  src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > PUT /api/tasks/1 returns 401 without JWT
+ FAIL  src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > PATCH /api/tasks/1/move returns 401 without JWT
+ FAIL  src/test/tasks.test.ts > Tasks API > Auth enforcement on all task routes > DELETE /api/tasks/1 returns 401 without JWT
+Error: Could not locate the bindings file. Tried:
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node
+ → /Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/lib/binding/node-v141-darwin-arm64/better_sqlite3.node
+ ❯ bindings ../node_modules/bindings/bindings.js:126:9
+ ❯ new Database ../node_modules/better-sqlite3/lib/database.js:48:64
+ ❯ Module.createTestDb src/test/helpers.ts:23:14
+     21| 
+     22| export function createTestDb(): Database.Database {
+     23|   const db = new Database(':memory:');
+       |              ^
+     24|   const schema = loadSchema();
+     25|   db.exec(schema);
+ ❯ src/test/tasks.test.ts:13:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { tries: [ '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Debug/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/out/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/Release/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/build/default/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/compiled/25.9.0/darwin/arm64/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/release/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/debug/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_modules/better-sqlite3/addon-build/default/install-root/better_sqlite3.node', '/Users/perisa/Documents/Projects/NewProject3/Users/perisa/Documents/Projects/NewProject3/node_m
+
+... Output truncated at 100000 bytes.
+
+Exit code: 1
+[Command failed with exit code 1]
+[Output was truncated due to size limits]
