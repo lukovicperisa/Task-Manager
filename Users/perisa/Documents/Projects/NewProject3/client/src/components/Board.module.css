@@ -1,0 +1,33 @@
+.boardWrapper {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.columns {
+  display: flex;
+  gap: var(--space-4);
+  overflow-x: auto;
+  padding: 0 var(--space-4) var(--space-4);
+  flex: 1;
+  align-items: flex-start;
+  min-height: 0;
+}
+
+/* Ensure columns fill available height */
+.columns > * {
+  flex: 1;
+  min-width: 280px;
+}
+
+@media (max-width: 900px) {
+  .columns {
+    padding: 0 var(--space-3) var(--space-3);
+    gap: var(--space-3);
+  }
+
+  .columns > * {
+    min-width: 260px;
+  }
+}
